@@ -1,0 +1,1 @@
+[{"api_key_env":"PROVIDER_A_API_KEY","base_url":"https://api.example.com/v1","model":"some-model","name":"provider-a"},{"api_key_env":"PROVIDER_B_API_KEY","base_url":"https://api.another-example.com/v1","max_tokens":4096,"model":"another-model","name":"provider-b","timeout":180}]
